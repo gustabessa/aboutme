@@ -1,0 +1,183 @@
+const portfolioCopy = {
+  pt: {
+    locale: 'pt-BR',
+    title: 'Gustavo Bessa | Tech Lead',
+    description: 'Gustavo Bessa, Tech Lead do squad AgFintech na Grão Direto. Desenvolvimento de software com agentes de IA e certificação AWS Solutions Architect Associate.',
+    nav: {
+      home: 'gustabessa, início',
+      label: 'Navegação principal',
+      language: 'Idioma do portfólio',
+      work: 'Atuação',
+      career: 'Trajetória',
+      projects: 'Projetos',
+      contact: 'Contato',
+    },
+    hero: {
+      description: 'Sou desenvolvedor full-stack e líder técnico. Gosto de entender o problema de produto, pensar na solução com o time e colocar a mão no código. Hoje, agentes de IA fazem parte do meu fluxo de desenvolvimento.',
+      action: 'Ver atuação',
+      portraitAlt: 'Retrato de Gustavo Bessa',
+      location: 'Uberaba, Minas Gerais',
+    },
+    work: {
+      title: 'Como trabalho',
+      stack: 'Stack',
+      credential: 'Ver credencial na Credly',
+      leadership: {
+        title: 'Liderança técnica',
+        description: 'Alinho decisões técnicas com as pessoas envolvidas no produto e ajudo o time a evoluir com mentoria e iniciativas de qualidade de código.',
+      },
+      agents: {
+        title: 'Desenvolvimento com agentes',
+        description: 'Uso agentes de IA para planejar tarefas, desenvolver software e monitorar a saúde dos sistemas. Integro ferramentas de observabilidade via MCP para investigar problemas e orientar melhorias.',
+      },
+      cloud: {
+        title: 'Arquitetura em nuvem',
+        description: 'AWS Certified Solutions Architect – Associate (SAA-C03), com foco em segurança, resiliência, desempenho e otimização de custos na nuvem.',
+      },
+    },
+    career: {
+      title: 'Trajetória',
+      present: 'atual',
+      grainTrading: {
+        title: 'Comercialização de grãos',
+        description: 'Criei e modernizei plataformas web e mobile para compra e venda de grãos e insumos, incluindo iniciativas de barter e marketplaces abertos e fechados. Também mantive os cálculos de formação de preços (price formation) de cada empresa, considerando cotações da CBOT, interpolação da curva de câmbio do dólar futuro e componentes como prêmio e frete.',
+      },
+      agfintech: 'Além das integrações com instituições bancárias e plataformas de Banking as a Service (BaaS), participei da evolução do sistema próprio de gestão de direitos creditórios. A operação de factoring, antes acompanhada em planilha, passou para esse sistema. Com a criação do FIDC, apoiei o planejamento e atuei na execução de integrações que conectaram o checklist interno ao envio das operações ao fundo.',
+      graoDireto: 'Entrei como desenvolvedor full-stack e hoje sou Tech Lead do squad AgFintech.',
+      whatsapp: {
+        title: 'Comunicação via WhatsApp',
+        description: 'Criei e mantive fluxos de comunicação automática via WhatsApp usando Twilio Studio e a API da Meta.',
+      },
+      mduTenure: '1 ano e 5 meses',
+      mdu: 'Atuei como desenvolvedor full-stack no Bigdim, com foco em funcionalidades de delivery para web e mobile.',
+      iftmTenure: '3 anos',
+      iftm: 'Tecnólogo em Análise e Desenvolvimento de Sistemas (curso superior).',
+    },
+    projects: {
+      title: 'Projetos pessoais',
+      fleetlog: {
+        description: 'Criei o FleetLog para reunir em um só lugar o histórico dos veículos da família, que costuma ficar espalhado entre planilhas, recibos e conversas. Cada pessoa acessa a garagem compartilhada com a própria conta e pode registrar abastecimentos e despesas, acompanhar o custo por quilômetro e organizar lembretes de manutenção por data ou quilometragem.',
+        source: 'Ver código no GitHub',
+        guide: 'Guia de self-hosting',
+        swipe: 'Deslize para ver as outras telas.',
+        screenshots: {
+          garage: 'Garagem no desktop',
+          costs: 'Painel de custos por categoria e por quilômetro',
+          mobile: 'Garagem no celular',
+        },
+        openScreenshot: 'Abrir captura ampliada',
+        demoData: 'FleetLog com dados de demonstração',
+        stackTitle: 'Stack e arquitetura',
+        stack: 'O frontend é uma PWA em Angular. O backend em Go serve a interface e a API na mesma origem e usa PostgreSQL para persistir os registros. O projeto oferece integração opcional com armazenamento compatível com S3 para fotos privadas e OpenID Connect para login.',
+        deploymentTitle: 'Como roda no homelab',
+        deployment: 'O deploy usa Docker Compose no Dokploy. Uma imagem reúne o frontend e o backend, e o PostgreSQL roda em um serviço separado, em rede interna e com volume persistente. O acesso ao app passa pelo proxy HTTPS. O Woodpecker testa e publica as imagens versionadas no GitHub Container Registry, e a versão que vai para o homelab é escolhida no Dokploy.',
+      },
+      clipzone: {
+        description: 'Área de transferência para enviar textos e links entre seus dispositivos ou compartilhar com pessoas convidadas, com histórico por espaço.',
+        plan: 'A primeira versão prevê Angular, Go e SQLite para self-hosting, com extensão de navegador e criptografia de ponta a ponta.',
+      },
+      homelab: {
+        description: 'Uso o homelab para hospedar projetos pessoais e cuidar dos meus próprios deploys. O próximo passo é dedicar um segundo PC a experimentos com modelos de IA locais.',
+        running: 'Em operação',
+        appsTitle: 'Servidor de aplicações',
+        apps: 'Roda aplicações em contêineres com Docker Compose e Dokploy. Um dos serviços hospedados é o',
+        planned: 'Em planejamento',
+        aiTitle: 'PC de IA local',
+        ai: 'A ideia é rodar modelos para recursos de voz e explorar integrações via MCP (Model Context Protocol). A inferência local evita custos por chamada a APIs de IA.',
+      },
+    },
+    footer: { title: 'Vamos conversar', punctuation: '?', email: 'E-mail' },
+  },
+
+  en: {
+    locale: 'en',
+    title: 'Gustavo Bessa | Tech Lead',
+    description: 'Gustavo Bessa, Tech Lead for the AgFintech squad at Grão Direto. Software development with AI agents and AWS Solutions Architect Associate certification.',
+    nav: {
+      home: 'gustabessa, home',
+      label: 'Main navigation',
+      language: 'Portfolio language',
+      work: 'Work',
+      career: 'Experience',
+      projects: 'Projects',
+      contact: 'Contact',
+    },
+    hero: {
+      description: 'I’m a full-stack developer and tech lead. I like understanding the product problem, working through a solution with the team, and writing code. AI agents are part of my development workflow.',
+      action: 'See how I work',
+      portraitAlt: 'Portrait of Gustavo Bessa',
+      location: 'Uberaba, Minas Gerais, Brazil',
+    },
+    work: {
+      title: 'How I work',
+      stack: 'Tech stack',
+      credential: 'View credential on Credly',
+      leadership: {
+        title: 'Technical leadership',
+        description: 'I align technical decisions with product stakeholders and help the team grow through mentoring and code quality initiatives.',
+      },
+      agents: {
+        title: 'Software development with AI agents',
+        description: 'I use AI agents to plan tasks, develop software, and monitor system health. I connect observability tools through MCP to investigate issues and guide improvements.',
+      },
+      cloud: {
+        title: 'Cloud architecture',
+        description: 'AWS Certified Solutions Architect – Associate (SAA-C03), with a focus on cloud security, resilience, performance, and cost optimization.',
+      },
+    },
+    career: {
+      title: 'Experience',
+      present: 'present',
+      grainTrading: {
+        title: 'Grain trading',
+        description: 'I built and modernized web and mobile platforms for trading grain and agricultural inputs, including barter initiatives and open and closed marketplaces. I also maintained company-specific price formation calculations using CBOT quotes, interpolation on the USD futures curve, and price components such as premiums and freight.',
+      },
+      agfintech: 'Alongside integrations with banks and Banking as a Service (BaaS) platforms, I helped evolve our in-house receivables management system. The factoring operation moved from a spreadsheet into that system. When a Brazilian receivables investment fund (FIDC) was established, I helped plan and implement integrations that connected our internal checklist to the submission of transactions to the fund.',
+      graoDireto: 'I joined as a full-stack developer and now lead the AgFintech squad as Tech Lead.',
+      whatsapp: {
+        title: 'WhatsApp messaging',
+        description: 'I built and maintained automated WhatsApp messaging workflows using Twilio Studio and Meta’s API.',
+      },
+      mduTenure: '1 year and 5 months',
+      mdu: 'I worked as a full-stack developer on Bigdim, focusing on delivery features for web and mobile.',
+      iftmTenure: '3 years',
+      iftm: 'Undergraduate technology degree in Systems Analysis and Development.',
+    },
+    projects: {
+      title: 'Personal projects',
+      fleetlog: {
+        description: 'I built FleetLog to keep family vehicle records in one place. They often end up scattered across spreadsheets, receipts, and conversations. Each person can sign in to the shared garage with their own account to log fuel and expenses, track cost per kilometer, and set maintenance reminders based on dates or mileage.',
+        source: 'View source on GitHub',
+        guide: 'Self-hosting guide',
+        swipe: 'Swipe to see more screenshots.',
+        screenshots: {
+          garage: 'Desktop garage',
+          costs: 'Costs by category and per kilometer',
+          mobile: 'Mobile garage',
+        },
+        openScreenshot: 'Open full-size screenshot',
+        demoData: 'FleetLog with demo data',
+        stackTitle: 'Stack and architecture',
+        stack: 'The frontend is an Angular PWA. The Go backend serves the interface and API from the same origin and stores records in PostgreSQL. Optional integrations include S3-compatible storage for private photos and OpenID Connect for sign-in.',
+        deploymentTitle: 'How it runs in the homelab',
+        deployment: 'I deploy it with Docker Compose on Dokploy. One image contains the frontend and backend. PostgreSQL runs as a separate service on an internal network with a persistent volume. The app is served through an HTTPS proxy. Woodpecker tests and publishes versioned images to GitHub Container Registry, and I select the release to deploy in Dokploy.',
+      },
+      clipzone: {
+        description: 'A shared clipboard for sending text and links between your own devices or to invited people, with a history for each space.',
+        plan: 'The first version is planned around Angular, Go, and SQLite for self-hosting, with a browser extension and end-to-end encryption.',
+      },
+      homelab: {
+        description: 'I use my homelab to host personal projects and manage my own deployments. The next step is to dedicate a second PC to experimenting with local AI models.',
+        running: 'Running',
+        appsTitle: 'Application server',
+        apps: 'Runs containerized applications with Docker Compose and Dokploy. One of the hosted services is',
+        planned: 'Planned',
+        aiTitle: 'Local AI PC',
+        ai: 'I plan to run models for voice features and explore integrations through MCP (Model Context Protocol). Local inference avoids per-call costs from AI APIs.',
+      },
+    },
+    footer: { title: 'Let’s talk', punctuation: '.', email: 'Email' },
+  },
+};
+
+export default portfolioCopy;
