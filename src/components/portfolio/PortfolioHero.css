@@ -15,6 +15,10 @@ h1 { font-size: clamp(4.4rem, 10.6vw, 9.5rem); line-height: .86; margin-block: 2
 .portrait img { aspect-ratio: 1 / 1; object-fit: cover; object-position: center 42%; border-radius: 7px; }
 .portrait figcaption { padding: 12px 4px 3px; color: var(--muted); font: .73rem var(--mono); }
 
+@media (min-width: 741px) {
+  .portrait { align-self: start; }
+}
+
 @media (max-width: 740px) {
   .hero { grid-template-columns: 1fr; gap: 24px; padding-block: 40px; }
   .hero h1 { font-size: clamp(3.3rem, 13.5vw, 5.5rem); margin-block: 18px; }
