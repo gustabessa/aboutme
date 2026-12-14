@@ -1,0 +1,40 @@
+.project-details { margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.project-details h4 { margin: 0; }
+.homelab-node { padding: clamp(14px, 2vw, 20px); border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+.homelab-node-planned { border-style: dashed; }
+.project-concept .homelab-node-planned .eyebrow { color: var(--muted); }
+
+.fleetlog { margin-top: 28px; padding: clamp(18px, 3.2vw, 36px); }
+.fleetlog-intro, .fleetlog-details { display: grid; gap: 24px; }
+.fleetlog-intro { grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr); }
+.fleetlog-intro h3 { margin-top: 8px; font-size: clamp(2.5rem, 5.75vw, 4.7rem); line-height: 1; letter-spacing: -.07em; }
+.fleetlog-intro p:not(.eyebrow), .fleetlog-details p { color: var(--muted); }
+.fleetlog-intro .actions { margin-top: 16px; }
+.fleetlog-screens-hint { display: none; }
+.fleetlog-screens { display: grid; grid-template-columns: 1fr 1fr .43fr; gap: 14px; margin-top: 28px; }
+.fleetlog-screens figure { min-width: 0; }
+.fleetlog-screens a { display: block; border-radius: 8px; }
+.fleetlog-screens a:hover { outline: 1px solid var(--accent); }
+.fleetlog-screens img { height: auto; border: 1px solid var(--line); border-radius: 8px; }
+.fleetlog-screens figcaption { color: var(--muted); margin-top: 8px; font-size: .82rem; }
+.fleetlog-details { grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); margin-top: 24px; padding-top: 22px; }
+.fleetlog-details h4 { margin: 0 0 8px; font-size: 1rem; }
+.project-concept { margin-top: 14px; }
+.project-concept .eyebrow { margin: 0 0 8px; color: var(--accent); }
+
+@media (max-width: 740px) {
+  .project-details, .fleetlog-intro, .fleetlog-details { grid-template-columns: 1fr; }
+  .fleetlog-screens-hint { display: block; margin-top: 18px; color: var(--muted); font-size: .82rem; }
+  .fleetlog-screens {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(88%, 360px);
+    margin-top: 8px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 8px;
+  }
+  .fleetlog-screens figure { scroll-snap-align: start; }
+  .fleetlog-screens img { aspect-ratio: 4 / 3; object-fit: contain; background: var(--bg); }
+  .fleetlog-screens a:focus-visible { outline-offset: -3px; }
+}

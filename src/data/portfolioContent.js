@@ -1,4 +1,4 @@
-const portfolioCopy = {
+const portfolioContent = {
   pt: {
     locale: 'pt-BR',
     title: 'Gustavo Bessa | Tech Lead',
@@ -180,4 +180,4 @@ const portfolioCopy = {
   },
 };
 
-export default portfolioCopy;
+export default portfolioContent;
